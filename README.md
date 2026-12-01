@@ -6,9 +6,9 @@ Vite+ & bun
 ## 実行
 
 ```sh
-bun ci
-bun dev
-bun build && bun preview
+vp i
+vp dev
+vp build && vp preview
 ```
 
 ## date-fns

@@ -7,12 +7,14 @@
     "dev": "vp dev",
     "build": "tsc -b && vp build",
     "preview": "vp preview",
-    "format": "biome format --write . && dprint fmt",
-    "check": "biome check --write . && dprint check",
+    "format": "bun fmt",
+    "check": "bun fmt && bun check --no-script",
     "trivy:check": "trivy fs . && trivy config .",
     "trivy:license": "trivy fs --scanners license --severity HIGH,CRITICAL .",
     "license": "license-checker --csv | awk -F, 'BEGIN {OFS=\",\"} {temp=$2; $2=$3; $3=temp; print}' > tmp-license.csv",
-    "prepare": "vp config"
+    "prepare": "vp config",
+    "lint": "bun check --no-script",
+    "lint-tsc": "tsc --noEmit"
   },
   "dependencies": {
     "color": "^5.0.3",
